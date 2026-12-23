@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d3a">
+  <title>Sasaram Chess Academy</title>
+  <meta name="description" content="Sasaram Chess Academy — Think, Learn, Play, Win. Chess coaching in Sasaram, Rohtas, Bihar.">
+  <style>
+    :root{--navy:#101d3a;--red:#d62839;--gold:#e6b84a;--white:#fff;--ink:#172033}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6fa;color:var(--ink);line-height:1.6}
+    header{background:var(--navy);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+    .brand{font-weight:800;letter-spacing:1px;font-size:clamp(18px,3vw,25px)} .brand span{color:var(--gold)}
+    nav a{color:#fff;text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{background:linear-gradient(135deg,#101d3a,#1d315b);color:white;padding:64px 6%;text-align:center}
+    .hero h1{font-size:clamp(34px,6vw,58px);line-height:1.1;margin:0 0 14px}.hero p{font-size:clamp(17px,2vw,21px);margin:0 auto 24px;max-width:700px}
+    .tagline{color:var(--gold);font-weight:800;letter-spacing:2px}
+    .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:12px 22px;border-radius:7px;font-weight:700}
+    main{max-width:1050px;margin:auto;padding:34px 20px}.poster-wrap{display:flex;justify-content:center;margin:0 auto 34px}
+    .poster-wrap img{display:block;width:min(100%,650px);height:auto;border-radius:12px;box-shadow:0 12px 35px #14213d24}
+    .poster-missing{width:min(100%,650px);padding:34px;border:2px dashed #9aa5b8;border-radius:12px;text-align:center;background:white;color:#536078}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:28px 0}
+    .card{background:#fff;border-radius:12px;padding:23px;box-shadow:0 5px 20px #14213d10;border-top:4px solid var(--gold)}
+    h2{color:var(--navy);margin-top:0}.card h3{margin:0 0 8px;color:var(--red)}
+    .contact{background:var(--navy);color:#fff;border-radius:12px;padding:28px;text-align:center;margin-top:28px}.contact h2{color:#fff}
+    footer{text-align:center;padding:22px;background:#0b1429;color:#dbe2f0;font-size:14px}
+    @media(max-width:600px){nav a{margin:0 12px 0 0}header{justify-content:center;text-align:center}.hero{padding:48px 20px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">SASARAM <span>CHESS ACADEMY</span></div>
+  <nav><a href="#about">About</a><a href="#coaching">Coaching</a><a href="#contact">Contact</a></nav>
+</header>
+<section class="hero">
+  <div class="tagline">THINK • LEARN • PLAY • WIN</div>
+  <h1>Build Your Game.<br>Strengthen Your Mind.</h1>
+  <p>Learn chess with structured guidance, practical training and a passion for the game.</p>
+  <a class="btn" href="tel:+918409571524">Contact the Academy</a>
+</section>
+<main>
+  <section class="poster-wrap" aria-label="Academy poster">
+    <img src="academy-poster.png" alt="Official Sasaram Chess Academy poster" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <div class="poster-missing" style="display:none"><strong>Academy poster image</strong><p>Upload your poster in this repository with the exact filename <b>academy-poster.png</b> to display it here.</p></div>
+  </section>
+  <section id="about">
+    <h2>About the Academy</h2>
+    <p>Sasaram Chess Academy provides chess learning and training for players who want to develop their understanding, skills and confidence at the board.</p>
+  </section>
+  <section class="grid" id="coaching">
+    <article class="card"><h3>Group Classes</h3><p>Learn alongside other chess players through guided lessons, practice and game analysis.</p></article>
+    <article class="card"><h3>Personal Coaching</h3><p>Individual attention focused on chess fundamentals, calculation, strategy and improvement.</p></article>
+    <article class="card"><h3>Online Classes</h3><p>Online chess coaching for learners who prefer to train remotely.</p></article>
+  </section>
+  <section class="card">
+    <h2>Meet the Coach</h2>
+    <p><strong>Ayush Kumar Sharma</strong><br>Founder &amp; Head Coach<br>Senior National Arbiter</p>
+  </section>
+  <section class="contact" id="contact">
+    <h2>Contact &amp; Visit</h2>
+    <p><strong>Sasaram Chess Academy</strong></p>
+    <p>District Sport Complex, New Stadium, Fazalganj,<br>Sasaram, Rohtas, Bihar</p>
+    <p>Phone: <a style="color:#fff" href="tel:+918409571524">8409571524</a></p>
+    <a class="btn" href="https://wa.me/918409571524">Contact on WhatsApp</a>
+  </section>
+</main>
+<footer>© <span id="year"></span> Sasaram Chess Academy. All rights reserved.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
